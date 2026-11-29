@@ -1,0 +1,39 @@
+# Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Test / log
+TestResults/
+*.log
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# İşletim sistemi
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Etiketlenmemiş (yarım kalmış) yüz kaydı
+FaceRecognition/FaceData/.yeni_kayit/
+
+# Eski denemeden kalan bos ic repo
+/faceRecongnition/

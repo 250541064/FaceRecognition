@@ -140,6 +140,6 @@ FaceRecognition/
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** _Ad Soyad_
-- **Öğrenci No:** _Numara_
+- **Ad Soyad:** Muhammet Eren Alptekin
+- **Öğrenci No:** 250541064
 - **Ders:** Nesne Tabanlı Programlama (YMH 219)
